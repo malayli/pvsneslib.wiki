@@ -46,7 +46,7 @@ u8 bgMapX;
 u16 bgMapY;
 u16 bgMapYMax;
 
-/*!\brief Set the tile map priority at {x, y, width, height, pageNumber}
+/*!\brief Set the priority of a tile map area at {x, y, width, height, pageNumber}
     \param tileMap the tile map
     \param priority the priority to be set for the tile map area
     \param x the X position of the tile map area
