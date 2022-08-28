@@ -56,7 +56,7 @@ u16 bgMapYMax;
     \param pageNumber    size of tile graphics
     \return the updated tile map
 */
-u8 * updateTileMapAreaWithPriority(char *tileMap, u8 priority, u16 x, u16 y, u16 width, u16 height, u8 pageNumber) {
+char * updateTileMapAreaWithPriority(char *tileMap, u8 priority, u16 x, u16 y, u16 width, u16 height, u8 pageNumber) {
     bgMapPageNumberSize = 1024 * pageNumber;
     bgMapX = 0;
     bgMapY = (y * 32) + bgMapPageNumberSize;
